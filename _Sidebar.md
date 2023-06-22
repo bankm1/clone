@@ -25,11 +25,11 @@
 > **[Use Configurations](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Configurations)** <br />
 > **[Get USB Serial from Motherboard](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Get-USB-Serial-from-Motherboard)** <br />
 ## Additional Configurations
-> **[Fix Shutdown button in Mainsail](#fix-shutdown-button-in-mainsail)** <br />
-> **[Add Webcams Support](#add-webcams-support)** <br />
-> **[Add Timelapse Support](#add-timelapse-support)** <br />
-> **[Add Exclude Objects Support](#add-exclude-objects-support)** <br />
-> **[Use Neopixels Ring Light](#use-neopixels-ring-light)** <br />
+> **[Fix Shutdown button in Mainsail](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Fix-Shutdown-button-in-Mainsail)** <br />
+> **[Add Webcams Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Webcams-Support)** <br />
+> **[Add Timelapse Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Timelapse-Support)** <br />
+> **[Add Exclude Objects Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Exclude-Objects-Support)** <br />
+> **[Use Neopixels Ring Light](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Neopixels-Ring-Light)** <br />
 ## Printer Calibration
 > **[Calibrate your Printer](#calibrate-your-printer)** <br />
 > **[Measure resonances with Raspberry Pi Pico](#measure-resonances-with-raspberry-pi-pico)** <br />
