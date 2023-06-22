@@ -21,26 +21,3 @@
 - Once connected, on the left part of the window you have access to the folders and files of your Speeder Pad and on the right part to the SSH command prompt window:
 
 ![Capture d’écran 2022-12-12 à 02 13 17](https://user-images.githubusercontent.com/12702322/206941372-21da318e-0175-4219-bc4d-7fbf3f360dcb.jpg)
-
-</details>
-
-<br />
-
-## Change pi User Password
-
-<details>
-<summary>Show / Hide</summary>
-<br />
-
-It's possible to change the password of the `pi` user:
-
-- In the SSH command prompt window, enter the following command:
-    ```
-    passwd
-    ```
-- You’ll get asked to enter your current password for verification -> `flsun`.
-
-- After verification, you can type in your new password and press `Enter`.
-  - **Note: You’ll not be able to see any characters on the window while entering the password. So, don’t panic, just type in your password and press `Enter`.**
-
-- Once you’ve successfully verified your password, it’ll get applied right away.
