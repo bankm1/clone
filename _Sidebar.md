@@ -14,13 +14,13 @@
 > **[Install Official Builds (1 instance)](#install-official-builds-1-instance)** <br />
 > **[Install Official Builds (Multiple instances)](#install-official-builds-multiple-instances)** <br />
 ## Update Motherboard Firmware
-> **[Update V400 Motherboard Firmware (MKS Robin Nano V2.0 - STM32F103)](#update-v400-motherboard-firmware-mks-robin-nano-v20----stm32f103)** <br />
-> **[Update V400 Motherboard Firmware (Nano V2.1 Clone - GD32F303)](#update-v400-motherboard-firmware-nano-v21-clone---gd32f303)** <br />
-> **[Update V400 Motherboard Firmware (BigTreeTech SKR 3.0)](#update-v400-motherboard-firmware-bigtreetech-skr-30)** <br />
+> **[V400 Firmware (MKS Robin Nano V2.0 - STM32F103)](#update-v400-motherboard-firmware-mks-robin-nano-v20----stm32f103)** <br />
+> **[V400 Firmware (Nano V2.1 Clone - GD32F303)](#update-v400-motherboard-firmware-nano-v21-clone---gd32f303)** <br />
+> **[V400 Firmware (BigTreeTech SKR 3.0)](#update-v400-motherboard-firmware-bigtreetech-skr-30)** <br />
 
-> **[Update Super Racer Motherboard Firmware (MKS Robin Nano V3.0/V3.1)](#update-super-racer-motherboard-firmware-mks-robin-nano-v30v31)** <br />
-> **[Update Super Racer Motherboard Firmware (BigTreeTech SKR 1.3)](#update-super-racer-motherboard-firmware-bigtreetech-skr-13)** <br />
-> **[Update Super Racer Motherboard Firmware (BigTreeTech SKR 2.0)](#update-super-racer-motherboard-firmware-bigtreetech-skr-20)** <br />
+> **[Super Racer Firmware (MKS Robin Nano V3.0/V3.1)](#update-super-racer-motherboard-firmware-mks-robin-nano-v30v31)** <br />
+> **[Super Racer Firmware (BigTreeTech SKR 1.3)](#update-super-racer-motherboard-firmware-bigtreetech-skr-13)** <br />
+> **[Super Racer Firmware (BigTreeTech SKR 2.0)](#update-super-racer-motherboard-firmware-bigtreetech-skr-20)** <br />
 ## Klipper Configurations
 > **[Use Configurations](#use-configurations)** <br />
 > **[Get USB Serial from Motherboard](#get-usb-serial-from-motherboard)** <br />
