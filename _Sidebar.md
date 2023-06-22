@@ -40,9 +40,9 @@
 > **• [Enable Firmware Retraction](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Enable-Firmware-Retraction)** <br />
 > **• [Display Thumbnails in Mainsail and KlipperScreen](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Display-Thumbnails-in-Mainsail-and-KlipperScreen)** <br />
 ## For Advanced Users Only
-> **• [Enable Root Access](#enable-root-access)** <br />
-> **• [Change SSH Welcome Message and Cleanup Files](#change-ssh-welcome-message-and-cleanup-files)** <br />
-> **• [Set a Static IP Address](#set-a-static-ip-address)** <br />
-> **• [Change Boot Logo](#change-boot-logo)** <br />
+> **• [Enable Root Access](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Enable-Root-Access)** <br />
+> **• [Change SSH Welcome Message and Cleanup Files](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-SSH-Welcome-Message-and-Cleanup-Files)** <br />
+> **• [Set a Static IP Address](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Set-a-Static-IP-Address)** <br />
+> **• [Change Boot Logo](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Boot-Logo)** <br />
 
 **[Special Thanks](#special-thanks)** <br />
