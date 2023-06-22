@@ -1,0 +1,1 @@
+To display thumbnails on screen, see documentation here: <a href="https://klipperscreen.readthedocs.io/en/latest/Thumbnails/" target="blank">Thumbnails | KlipperScreen</a>.
