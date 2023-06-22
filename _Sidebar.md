@@ -45,4 +45,4 @@
 > **• [Set a Static IP Address](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Set-a-Static-IP-Address)** <br />
 > **• [Change Boot Logo](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Boot-Logo)** <br />
 
-**[Special Thanks](#special-thanks)** <br />
+**[Special Thanks](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Special-Thanks)** <br />
