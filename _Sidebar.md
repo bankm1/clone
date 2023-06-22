@@ -14,11 +14,11 @@
 > **[Install Official Builds (1 instance)](#install-official-builds-1-instance)** <br />
 > **[Install Official Builds (Multiple instances)](#install-official-builds-multiple-instances)** <br />
 ## Update Motherboard Firmware
-> **[V400 (MKS Robin Nano V2.0 - STM32F103)](#update-v400-motherboard-firmware-mks-robin-nano-v20----stm32f103)** <br />
+> **[V400 (MKS Nano V2.0 - STM32F103)](#update-v400-motherboard-firmware-mks-robin-nano-v20----stm32f103)** <br />
 > **[V400 (Nano V2.1 Clone - GD32F303)](#update-v400-motherboard-firmware-nano-v21-clone---gd32f303)** <br />
 > **[V400 (BigTreeTech SKR 3.0)](#update-v400-motherboard-firmware-bigtreetech-skr-30)** <br />
 
-> **[Super Racer (MKS Robin Nano V3.0/V3.1)](#update-super-racer-motherboard-firmware-mks-robin-nano-v30v31)** <br />
+> **[Super Racer (MKS Nano V3.0/V3.1)](#update-super-racer-motherboard-firmware-mks-robin-nano-v30v31)** <br />
 > **[Super Racer (BigTreeTech SKR 1.3)](#update-super-racer-motherboard-firmware-bigtreetech-skr-13)** <br />
 > **[Super Racer (BigTreeTech SKR 2.0)](#update-super-racer-motherboard-firmware-bigtreetech-skr-20)** <br />
 ## Klipper Configurations
