@@ -1,4 +1,4 @@
-**Note:** Wiring for BigTreeTech SKR 3.0 is available <a href="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/blob/main/Configurations/FLSUN%20V400/FLSUN%20V400%20-%20BigTreeTech%20SKR%203.0%20Wiring.png?raw=true" target="blank">here</a>
+**Note:** Wiring for BigTreeTech SKR 3.0 is available <a href="https://raw.githubusercontent.com/Guilouz/Klipper-Flsun-Speeder-Pad/main/Configurations/FLSUN%20V400/FLSUN%20V400%20-%20BigTreeTech%20SKR%203.0%20Wiring.png" target="_blank">here</a>
 
 
 It's important that your motherboard firmware version matches with the installed Klipper version.
