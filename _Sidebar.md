@@ -22,8 +22,8 @@
 > **[Super Racer (BigTreeTech SKR 1.3)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(BigTreeTech-SKR-1.3))** <br />
 > **[Super Racer (BigTreeTech SKR 2.0)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(BigTreeTech-SKR-2.0))** <br />
 ## Klipper Configurations
-> **[Use Configurations](#use-configurations)** <br />
-> **[Get USB Serial from Motherboard](#get-usb-serial-from-motherboard)** <br />
+> **[Use Configurations](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Configurations)** <br />
+> **[Get USB Serial from Motherboard](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Get-USB-Serial-from-Motherboard)** <br />
 ## Additional Configurations
 > **[Fix Shutdown button in Mainsail](#fix-shutdown-button-in-mainsail)** <br />
 > **[Add Webcams Support](#add-webcams-support)** <br />
