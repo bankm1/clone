@@ -41,9 +41,9 @@ To update firmware, follow these instructions:
 
 - USB serial is needed for this, you can retrieve it by following this step: [Get USB Serial from Motherboard](#get-usb-serial-from-motherboard)
 
-- In the SSH command prompt window, enter the following command :
+- In the SSH command prompt window, enter the following command by replacing the XXXXX with the serial obtained previously:
     ```
-    make flash FLASH_DEVICE=/dev/serial/by-id/XXXXX (replacing the XXXXX with the serial obtained previously)
+    make flash FLASH_DEVICE=/dev/serial/by-id/XXXXX
     ```
 - It should look like this:
     ```
