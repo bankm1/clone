@@ -36,9 +36,9 @@
 > **• [Measure resonances with Fysetc Portable Input Shaper](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-Fysetc-Portable-Input-Shaper)** <br />
 > **• [Measure resonances with FLSUN ADXL](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-FLSUN-ADXL)** <br />
 ## Slicers Settings
-> **• [Start and End Gcode]()** <br />
-> **• [Enable Firmware Retraction]()** <br />
-> **• [Display Thumbnails]()** <br />
+> **• [Start and End Gcode](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Start-and-End-Gcode)** <br />
+> **• [Enable Firmware Retraction](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Enable-Firmware-Retraction)** <br />
+> **• [Display Thumbnails in Mainsail and KlipperScreen](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Display-Thumbnails-in-Mainsail-and-KlipperScreen)** <br />
 ## For Advanced Users Only
 > **• [Enable Root Access](#enable-root-access)** <br />
 > **• [Change SSH Welcome Message and Cleanup Files](#change-ssh-welcome-message-and-cleanup-files)** <br />
