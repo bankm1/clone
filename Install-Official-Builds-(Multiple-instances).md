@@ -80,4 +80,4 @@ Note: Installation may take several minutes.
 
 - You will get the latest versions of KlipperScreen which point to my repo (More info are available here: [KlipperScreen-Flsun-Speeder-Pad](https://github.com/Guilouz/KlipperScreen-Flsun-Speeder-Pad)).
 
-- Your Speeder Pad now running official builds with 3 instances.
+- Your Speeder Pad now running official builds with multiple instances.
