@@ -20,9 +20,9 @@ Change your Start and End Gcode in your Slicer settings like this:
   - For **PrusaSlicer** / **SuperSlicer**:
     - Start Gcode:
       ```
+      M140 S0
+      M104 S0
       START_PRINT BED_TEMP=[first_layer_bed_temperature] EXTRUDER_TEMP=[first_layer_temperature]
-      M104 S[first_layer_temperature]
-      M190 S[first_layer_bed_temperature]
       ```
     - End Gcode:
       ```
