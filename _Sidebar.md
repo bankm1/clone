@@ -14,13 +14,13 @@
 > **[Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance))** <br />
 > **[Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances))** <br />
 ## Update Motherboard Firmware
-> **[V400 (MKS Nano V2.0 - STM32F103)](#update-v400-motherboard-firmware-mks-robin-nano-v20----stm32f103)** <br />
-> **[V400 (Nano V2.1 Clone - GD32F303)](#update-v400-motherboard-firmware-nano-v21-clone---gd32f303)** <br />
-> **[V400 (BigTreeTech SKR 3.0)](#update-v400-motherboard-firmware-bigtreetech-skr-30)** <br />
+> **[V400 (MKS Nano V2.0 - STM32F103)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(MKS-Robin-Nano-V2.0----STM32F103))** <br />
+> **[V400 (Nano V2.1 Clone - GD32F303)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(Nano-V2.1-Clone---GD32F303))** <br />
+> **[V400 (BigTreeTech SKR 3.0)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(BigTreeTech-SKR-3.0))** <br />
 
-> **[Super Racer (MKS Nano V3.0/V3.1)](#update-super-racer-motherboard-firmware-mks-robin-nano-v30v31)** <br />
-> **[Super Racer (BigTreeTech SKR 1.3)](#update-super-racer-motherboard-firmware-bigtreetech-skr-13)** <br />
-> **[Super Racer (BigTreeTech SKR 2.0)](#update-super-racer-motherboard-firmware-bigtreetech-skr-20)** <br />
+> **[Super Racer (MKS Nano V3.0/V3.1)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(MKS-Robin-Nano-V3.0-V3.1))** <br />
+> **[Super Racer (BigTreeTech SKR 1.3)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(BigTreeTech-SKR-1.3))** <br />
+> **[Super Racer (BigTreeTech SKR 2.0)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(BigTreeTech-SKR-2.0))** <br />
 ## Klipper Configurations
 > **[Use Configurations](#use-configurations)** <br />
 > **[Get USB Serial from Motherboard](#get-usb-serial-from-motherboard)** <br />
