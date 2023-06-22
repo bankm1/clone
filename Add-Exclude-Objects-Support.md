@@ -1,0 +1,1 @@
+To use Exclude Objects function, see documentation here: <a href="https://docs.mainsail.xyz/overview/features/exclude-objects" target="blank">Exclude Objects | Mainsail</a>
