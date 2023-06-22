@@ -10,9 +10,9 @@
 > **[Change Timezone](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Timezone)** <br />
 > **[Change Wi-Fi Location](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Wi-Fi-Location)** <br />
 ## Klipper Installation
-> **[Delete Flsun Builds](#delete-flsun-builds)** <br />
-> **[Install Official Builds (1 instance)](#install-official-builds-1-instance)** <br />
-> **[Install Official Builds (Multiple instances)](#install-official-builds-multiple-instances)** <br />
+> **[Delete Flsun Builds](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Delete-Flsun-Builds)** <br />
+> **[Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance))** <br />
+> **[Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances))** <br />
 ## Update Motherboard Firmware
 > **[V400 (MKS Nano V2.0 - STM32F103)](#update-v400-motherboard-firmware-mks-robin-nano-v20----stm32f103)** <br />
 > **[V400 (Nano V2.1 Clone - GD32F303)](#update-v400-motherboard-firmware-nano-v21-clone---gd32f303)** <br />
