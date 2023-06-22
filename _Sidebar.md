@@ -1,46 +1,46 @@
 ## Informations
-> **[About](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki)** <br />
-> **[Repo Changelog](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Repo-Changelog)** <br />
-> **[STL Files & Themes](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/STL-Files-&-Themes)** <br />
+> **• [About](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki)** <br />
+> **• [Repo Changelog](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Repo-Changelog)** <br />
+> **• [STL Files & Themes](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/STL-Files-&-Themes)** <br />
 ## OS Configurations
-> **[Restore OS Image File](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Restore-OS-Image-File)** <br />
-> **[SSH Connection](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/SSH-Connection)** <br />
-> **[Change pi User Password](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-pi-User-Password)** <br />
-> **[Update Ubuntu dependencies](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Ubuntu-dependencies)** <br />
-> **[Change Timezone](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Timezone)** <br />
-> **[Change Wi-Fi Location](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Wi-Fi-Location)** <br />
+> **• [Restore OS Image File](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Restore-OS-Image-File)** <br />
+> **• [SSH Connection](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/SSH-Connection)** <br />
+> **• [Change pi User Password](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-pi-User-Password)** <br />
+> **• [Update Ubuntu dependencies](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Ubuntu-dependencies)** <br />
+> **• [Change Timezone](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Timezone)** <br />
+> **[• Change Wi-Fi Location](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Wi-Fi-Location)** <br />
 ## Klipper Installation
-> **[Delete Flsun Builds](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Delete-Flsun-Builds)** <br />
-> **[Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance))** <br />
-> **[Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances))** <br />
+> **• [Delete Flsun Builds](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Delete-Flsun-Builds)** <br />
+> **• [Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance))** <br />
+> **• [Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances))** <br />
 ## Update Motherboard Firmware
-> **[V400 (MKS Nano V2.0 - STM32F103)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(MKS-Robin-Nano-V2.0----STM32F103))** <br />
-> **[V400 (Nano V2.1 Clone - GD32F303)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(Nano-V2.1-Clone---GD32F303))** <br />
-> **[V400 (BigTreeTech SKR 3.0)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(BigTreeTech-SKR-3.0))** <br />
+> **• [V400 (MKS Nano V2.0 - STM32F103)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(MKS-Robin-Nano-V2.0----STM32F103))** <br />
+> **• [V400 (Nano V2.1 Clone - GD32F303)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(Nano-V2.1-Clone---GD32F303))** <br />
+> **• [V400 (BigTreeTech SKR 3.0)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(BigTreeTech-SKR-3.0))** <br />
 
-> **[Super Racer (MKS Nano V3.0/V3.1)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(MKS-Robin-Nano-V3.0-V3.1))** <br />
-> **[Super Racer (BigTreeTech SKR 1.3)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(BigTreeTech-SKR-1.3))** <br />
-> **[Super Racer (BigTreeTech SKR 2.0)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(BigTreeTech-SKR-2.0))** <br />
+> **• [Super Racer (MKS Nano V3.0/V3.1)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(MKS-Robin-Nano-V3.0-V3.1))** <br />
+> **• [Super Racer (BigTreeTech SKR 1.3)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(BigTreeTech-SKR-1.3))** <br />
+> **• [Super Racer (BigTreeTech SKR 2.0)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(BigTreeTech-SKR-2.0))** <br />
 ## Klipper Configurations
-> **[Use Configurations](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Configurations)** <br />
-> **[Get USB Serial from Motherboard](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Get-USB-Serial-from-Motherboard)** <br />
+> **• [Use Configurations](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Configurations)** <br />
+> **• [Get USB Serial from Motherboard](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Get-USB-Serial-from-Motherboard)** <br />
 ## Additional Configurations
-> **[Fix Shutdown button in Mainsail](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Fix-Shutdown-button-in-Mainsail)** <br />
-> **[Add Webcams Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Webcams-Support)** <br />
-> **[Add Timelapse Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Timelapse-Support)** <br />
-> **[Add Exclude Objects Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Exclude-Objects-Support)** <br />
-> **[Use Neopixels Ring Light](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Neopixels-Ring-Light)** <br />
+> **• [Fix Shutdown button in Mainsail](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Fix-Shutdown-button-in-Mainsail)** <br />
+> **• [Add Webcams Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Webcams-Support)** <br />
+> **• [Add Timelapse Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Timelapse-Support)** <br />
+> **• [Add Exclude Objects Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Exclude-Objects-Support)** <br />
+> **[• Use Neopixels Ring Light](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Neopixels-Ring-Light)** <br />
 ## Printer Calibration
-> **[Calibrate your Printer](#calibrate-your-printer)** <br />
-> **[Measure resonances with Raspberry Pi Pico](#measure-resonances-with-raspberry-pi-pico)** <br />
-> **[Measure resonances with Fysetc Portable Input Shaper](#measure-resonances-with-fysetc-portable-input-shaper)** <br />
-> **[Measure resonances with FLSUN ADXL](#measure-resonances-with-flsun-adxl)** <br />
+> **• [Calibrate your Printer](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Calibrate-your-Printer)** <br />
+> **• [Measure resonances with Raspberry Pi Pico](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-Raspberry-Pi-Pico)** <br />
+> **• [Measure resonances with Fysetc Portable Input Shaper](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-Fysetc-Portable-Input-Shaper)** <br />
+> **• [Measure resonances with FLSUN ADXL](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-FLSUN-ADXL)** <br />
 ## Slicers Settings
-> **[Slicer Side Changes](#slicer-side-changes)** <br />
+> **• [Slicer Side Changes](#slicer-side-changes)** <br />
 ## For Advanced Users Only
-> **[Enable Root Access](#enable-root-access)** <br />
-> **[Change SSH Welcome Message and Cleanup Files](#change-ssh-welcome-message-and-cleanup-files)** <br />
-> **[Set a Static IP Address](#set-a-static-ip-address)** <br />
-> **[Change Boot Logo](#change-boot-logo)** <br />
+> **• [Enable Root Access](#enable-root-access)** <br />
+> **• [Change SSH Welcome Message and Cleanup Files](#change-ssh-welcome-message-and-cleanup-files)** <br />
+> **• [Set a Static IP Address](#set-a-static-ip-address)** <br />
+> **• [Change Boot Logo](#change-boot-logo)** <br />
 
 **[Special Thanks](#special-thanks)** <br />
