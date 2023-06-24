@@ -35,7 +35,7 @@
 
 <img src="https://user-images.githubusercontent.com/12702322/189106620-6ebc2983-be6f-4fb2-a36e-89bb4cd7e54b.png" width="600">
 
-**Wiring for Super Racer (MKS Robin Nano V3.0/V3.1):**
+**Wiring for V400 & Super Racer (MKS Robin Nano V3.0/V3.1):**
 
 <img src="https://user-images.githubusercontent.com/12702322/197017354-f78b9ec9-e959-41ba-b178-14a05bc11da8.png" width="600">
 
