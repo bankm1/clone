@@ -31,7 +31,7 @@
 
 <br />
 
-**Wiring for V400 (MKS Robin Nano V2.0):**
+**Wiring for V400 (MKS Robin Nano V2.0 & Nano V2.1 Clone):**
 
 <img src="https://user-images.githubusercontent.com/12702322/189106620-6ebc2983-be6f-4fb2-a36e-89bb4cd7e54b.png" width="600">
 
