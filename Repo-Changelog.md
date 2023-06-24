@@ -1,3 +1,8 @@
+**24/06/2023:**
+  - Added Wiki for more visibilities.
+  - Added configurations files for V400 and MKS Nano V3.0/V3.1.
+  - Updated macros.cfg files.
+
 **22/05/2023:**
   - Updated macros.cfg files to support new PID menu on KlipperScreen.
 
