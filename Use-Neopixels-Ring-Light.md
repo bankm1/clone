@@ -21,7 +21,7 @@
 
 **Necessary:**
 
-- Neon Flexible Tube 1m T1616-Side 10mm PCB: [Here](https://fr.aliexpress.com/item/4000095850068.html?spm=a2g0o.store_pc_allProduct.8148356.60.19667739Amjjs4&pdp_npi=2%40dis%21EUR%21%E2%82%AC%2013%2C34%21%E2%82%AC%209%2C34%21%21%21%21%21%402100bddd16626284472777282ed43e%2112000015942927508%21sh)
+- Neon Flexible Tube 1m T1616-Side 10mm PCB: [Here](https://fr.aliexpress.com/item/1005004873951513.html?spm=a2g0o.productlist.main.97.4a3c779a7j2no7)
 
 - LED Strip WS2812 1 m 60 IP 30: [Here](https://fr.aliexpress.com/item/1005004308739687.html?spm=a2g0o.productlist.main.53.14242e824U8TYo)
 
