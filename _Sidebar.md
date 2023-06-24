@@ -17,6 +17,7 @@
 > **• [V400 (MKS Nano V2.0 - STM32F103)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(MKS-Robin-Nano-V2.0----STM32F103))** <br />
 > **• [V400 (Nano V2.1 Clone - GD32F303)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(Nano-V2.1-Clone---GD32F303))** <br />
 > **• [V400 (BigTreeTech SKR 3.0)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(BigTreeTech-SKR-3.0))** <br />
+> **• [V400 (MKS Nano V3.0/V3.1)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-SV400-Motherboard-Firmware-(MKS-Robin-Nano-V3.0-&-V3.1))** <br />
 
 > **• [Super Racer (MKS Nano V3.0/V3.1)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(MKS-Robin-Nano-V3.0-&-V3.1))** <br />
 > **• [Super Racer (BigTreeTech SKR 1.3)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Super-Racer-Motherboard-Firmware-(BigTreeTech-SKR-1.3))** <br />
