@@ -50,5 +50,71 @@ It include customized UI and a fix (from Surion79) to avoid errors with G28 and 
 
 * When the flash reaches 100% with the success message, you can unplug the KNOMI. It's now ready!
 
+## How to use KNOMI
+
+* To connect KNOMI to your WiFi network and set the host IP address, please follow this documentation: https://bigtreetech.github.io/docs/KNOMI.html#configuring-wifi
+
+* Go to your Mainsail Web interface then click on `Machine` tab.
+
+* Open the `macros.cfg` file and add this macro:
+
+    ```
+    [gcode_macro _KNOMI_STATUS]
+    variable_homing: False
+    variable_probing: False
+    gcode:
+    ```
+
+* With this macro, it is now possible to set the status wherever it's needed.
+
+* To activate the Homing function of KNOMI, it's necessary to place this code on all your G28 commands such as:
+
+    ```
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
+    G28
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
+    ```
+* Here is the list of macros in which a G28 is present:
+
+    ```
+    START_PRINT
+    END_PRINT
+    CANCEL_PRINT
+    Z_OFFSET_CALIBRATION
+    ENDSTOPS_CALIBRATION
+    DELTA_CALIBRATION
+    BED_LEVELING
+    PID_BED
+    PID_HOTEND
+    ```
+
+* The probe status must also be defined in `Z_OFFSET_CALIBRATION` macro such as:
+
+    ```
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
+    PROBE_CALIBRATE
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
+    ```
+
+* In `DELTA_CALIBRATION` macro such as:
+
+    ```
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
+    DELTA_CALIBRATE
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
+    ```
+
+* And in `BED_LEVELING` macro such as:
+
+    ```
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
+    BED_MESH_CALIBRATE
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
+    ```
+
+* Once done, click on `SAVE & RESTART` at the top right to save the file.
+
+* KNOMI takes care of the rest.
+
 <br /><br />
 You can find more info about KNOMI here: https://bigtreetech.github.io/docs/KNOMI.html
