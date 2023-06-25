@@ -1,1 +1,22 @@
-t
+KNOMI is a mini round screen designed specifically for Klipper running 3D printers, offering users a unique and personalized way to monitor their printer's operation. The screen displays important information through KNOMI UI, such as heated bed temperature, nozzle temperature, leveling status, printing progress, etc...
+
+I have made a Custom firmware for KNOMI for FLSUN V400.
+It include customized UI and a fix (from Surion79) to avoid errors with G28 and homing override.
+
+<img src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/d083e8e4-6af1-4ad9-8140-fd973c7f7064" width="600">
+
+
+## Needed
+
+* KNOMI available here : https://biqu.equipment/products/bigtreetech-knomi-v1-0
+* USB Type-C to USB-A cable to flash it and if you want to power it via USB
+* Cable and Dupont male female connectors if you want to power it on motherboard
+* V400 Fan Cover for KNOMI if you want to install it to the Hotend: [Printables](https://www.printables.com/model/495528-flsun-v400-fan-cover-for-bigtreetech-knomi)
+* Stand for KNOMI if you just want to install it somewhere else: [Printables](https://www.printables.com/model/511015-bigtreetech-knomi-stand)
+
+## Flash Firmware
+
+* First it's necessary to install [Visual Studio Code](https://code.visualstudio.com/download) software.
+
+<br /><br />
+You can find more info about KNOMI here: https://bigtreetech.github.io/docs/KNOMI.html
