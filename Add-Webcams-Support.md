@@ -1,4 +1,4 @@
-It's possible to improve Webcams support and in particular the framerate by uninstalling mjpg-streamer and installing Crowsnest daemon (see [here](https://github.com/mainsail-crew/crowsnest) for more info).
+It's possible to improve Webcams support and in particular the framerate by uninstalling mjpg-streamer and installing Crowsnest daemon (see [Crowsnest Documentation](https://crowsnest.mainsail.xyz/) for more info).
 
 <br />
 
