@@ -31,6 +31,7 @@
 > **• [Add Timelapse Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Timelapse-Support)** <br />
 > **• [Add Exclude Objects Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Exclude-Objects-Support)** <br />
 > **[• Use Neopixels Ring Light](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Neopixels-Ring-Light)** <br />
+> **[• Use Neopixels BigTreeTech KNOMI](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-BigTreeTech-KNOMI)** <br />
 ## Printer Calibration
 > **• [Calibrate your Printer](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Calibrate-your-Printer)** <br />
 > **• [Measure resonances with Raspberry Pi Pico](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-Raspberry-Pi-Pico)** <br />
