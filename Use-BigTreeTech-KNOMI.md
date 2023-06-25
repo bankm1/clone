@@ -11,7 +11,7 @@ It include customized UI and a fix (from Surion79) to avoid errors with G28 and 
 ## Needed
 
 * KNOMI available here : https://biqu.equipment/products/bigtreetech-knomi-v1-0
-* USB Type-C to USB-A cable to flash it and if you want to power it via USB
+* USB Type-C to USB-A cable compatible with data to flash it and if you want to power it via USB
 * Cable and Dupont male female connectors if you want to power it on motherboard
 * V400 Fan Cover for KNOMI if you want to install it to the Hotend: [Printables](https://www.printables.com/model/495528-flsun-v400-fan-cover-for-bigtreetech-knomi)
 * Stand for KNOMI if you just want to install it somewhere else: [Printables](https://www.printables.com/model/511015-bigtreetech-knomi-stand)
@@ -20,11 +20,35 @@ It include customized UI and a fix (from Surion79) to avoid errors with G28 and 
 ## Flash Firmware
 
 * First it's necessary to install [Visual Studio Code](https://code.visualstudio.com/download) software.
-* Once installed, launch it and click on `Extensions` icon (1) on the left:
+* Then, install [Git](https://git-scm.com/downloads/) tools.
+* Once installed, launch `Visual Studio Code` and click on `Extensions` icon (1) on the left:
 
   ![image](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/1ec62523-fe27-4163-adb8-9b2b56f7b781)
 
 * Type `platformio` in the search field (2) and click `Install` (3) on `PlatformIO IDE` extension.
+* When it's done, quit and relaunch `Visual Studio Code` software.
+* Click on the new `PlatformIO` icon appeared on the left and on `Pick a folder`:
+
+  <img width="343" alt="Capture d’écran 2023-06-25 à 16 59 29" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/24dfa5c7-9cf8-404d-b101-8c489e73dbf9">
+
+
+* Open Custom Firmware folder previously downloaded (English or French folder).
+* A new window will open asking `Do you trust the authors of the files in this folder?`, answer `Yes, I trust the authors`.
+* Then click on the bottom left on the `PlatformIO: Build` icon to compile firmware:
+
+  <img width="299" alt="Capture d’écran 2023-06-25 à 17 16 46" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/168fbf57-0f5d-4b7e-a6ef-4ca362555ceb">
+
+* When you have the message `SUCCESS` in Terminal, the firmware compiled successfully:
+
+  <img width="852" alt="Capture d’écran 2023-06-25 à 17 18 47" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/ca5adab8-be8c-42f3-84e4-99303b37e28d">
+
+* Now you can flash firmware on KNOMI by clicking on the icon `PlatformIO: Upload`:
+
+  <img width="296" alt="Capture d’écran 2023-06-25 à 17 21 45" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/c5499281-724b-4349-9a6b-c592254d26dc">
+
+* Then hold down the `BOOT` button on the KNOMI and connect it via USB to the computer. It is necessary to hold the button until the flash procedure detects the KNOMI.
+
+* When the flash reaches 100% with the success message, you can unplug the KNOMI. It's now ready!
 
 <br /><br />
 You can find more info about KNOMI here: https://bigtreetech.github.io/docs/KNOMI.html
