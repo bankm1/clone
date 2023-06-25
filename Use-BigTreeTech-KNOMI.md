@@ -88,6 +88,18 @@ It include customized UI and a fix (from Surion79) to avoid errors with G28 and 
     PID_HOTEND
     ```
 
+    **Note:** If you use `homing_override` function, it's not needed to replace all G28 commands, just place this code such as:
+
+    ```
+    [homing_override]
+    gcode:
+    ...
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
+    G28
+    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
+    ...
+    ```
+
 * The probe status must also be defined in `Z_OFFSET_CALIBRATION` macro such as:
 
     ```
