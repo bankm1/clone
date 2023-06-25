@@ -3,8 +3,8 @@ KNOMI is a mini round screen designed specifically for Klipper running 3D printe
 I have made a Custom firmware for KNOMI for FLSUN V400.
 It include customized UI and a fix (from Surion79) to avoid errors with G28 and homing override.
 
-<img src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/d083e8e4-6af1-4ad9-8140-fd973c7f7064" width="420">
-<img src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/9a332a88-3189-41e8-8138-78b5d05eb2be" width="420">
+<img src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/d083e8e4-6af1-4ad9-8140-fd973c7f7064" width="430">
+<img src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/9a332a88-3189-41e8-8138-78b5d05eb2be" width="430">
 
 
 
