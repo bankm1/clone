@@ -40,7 +40,7 @@ It include customized UI and a fix (from Surion79) to avoid errors with G28 and 
 
 * When you have the message `SUCCESS` in Terminal, the firmware compiled successfully:
 
-  <img width="852" alt="Capture d’écran 2023-06-25 à 17 18 47" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/ca5adab8-be8c-42f3-84e4-99303b37e28d">
+  <img width="600" alt="Capture d’écran 2023-06-25 à 17 18 47" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/ca5adab8-be8c-42f3-84e4-99303b37e28d">
 
 * Now you can flash firmware on KNOMI by clicking on the icon `PlatformIO: Upload`:
 
