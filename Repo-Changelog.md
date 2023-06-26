@@ -14,16 +14,16 @@
   - Added support for FLSUN ADXL.
 
 **15/03/2023:**
-  - Replace FLSUN restoration image file by new V1.2.
+  - Replaced FLSUN restoration image file by new V1.2.
 
 **12/03/2023:**
-  - Improve Gcode Arc support.
+  - Improved Gcode Arc support.
 
 **05/03/2023:**
   - Updated macros files to load default Bed Mesh at startup.
 
 **19/02/2023:**
-  - Fixed "default" bed mesh in START_PRINT macro.
+  - Fixed "default" bed mesh in `START_PRINT` macro.
 
 **18/02/2023:**
   - Fixed V400 Hotend LED for some configuration files.
