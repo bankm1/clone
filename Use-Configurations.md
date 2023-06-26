@@ -4,7 +4,7 @@
 <summary>Show / Hide</summary>
 <br />
 
-- Download and unzip my repository zip file here: https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/archive/refs/heads/main.zip
+- Download and unzip configurations files [here](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/archive/refs/heads/main.zip).
 
 - Go to your Mainsail Web interface then click on `Machine` tab.
 
@@ -22,7 +22,7 @@
 <summary>Show / Hide</summary>
 <br />
 
-- Download and unzip my repository zip file here: https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/archive/refs/heads/main.zip
+- Download and unzip configurations files [here](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/archive/refs/heads/main.zip).
 
 - Go to your Mainsail Web interface then click on `Machine` tab.
 
