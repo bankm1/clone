@@ -1,3 +1,6 @@
+**25/06/2023:**
+  - Added [Use BigTreeTech KNOMI](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-BigTreeTech-KNOMI) section.
+
 **24/06/2023:**
   - Added Wiki for more visibilities.
   - Added configurations files for V400 and MKS Nano V3.0/V3.1.
@@ -23,39 +26,39 @@
   - Fixed "default" bed mesh in START_PRINT macro.
 
 **18/02/2023:**
-  - Fixed V400 Hotend LED for some configuration files
-  - Fixed Z-Offset in configuration files
+  - Fixed V400 Hotend LED for some configuration files.
+  - Fixed Z-Offset in configuration files.
 
 **17/02/2023:**
-  - Updated all configuration files so that they are in line with the new version of KlipperScreen. **All your files need to be replaced with the new ones**
-  - New version of KlipperScreen which now allows to calibrate the Z-Offset and apply a safety Gcode Offset of 2mm before starting the first print
-  - Added configuration files for Super Racer with BigTreetech SKR 2.0 Rev A and Rev B
-  - Added new section to fix Shutdown button in Mainsail
-  - Improved 'Calibrate your Printer' section for new changes
-  - Added Start / End Gcode for Simplify3D
+  - Updated all configuration files so that they are in line with the new version of KlipperScreen. **All your files need to be replaced with the new ones**.
+  - New version of KlipperScreen which now allows to calibrate the Z-Offset and apply a safety Gcode Offset of 2mm before starting the first print.
+  - Added configuration files for Super Racer with BigTreetech SKR 2.0 Rev A and Rev B.
+  - Added new section to fix Shutdown button in Mainsail.
+  - Improved 'Calibrate your Printer' section for new changes.
+  - Added Start / End Gcode for Simplify3D.
 
 **10/02/2023:**
   - Added new section to fix Shutdown button in Mainsail (need to have latest update of Moonraker)
 
 **30/12/2022:**
-  - Fixed bad character in `printer.cfg` files for Super Racer
+  - Fixed bad character in `printer.cfg` files for Super Racer.
 
 **24/12/2022:**
-  - Updated `macros.cfg` file ([gcode_macro START_PRINT])
+  - Updated `macros.cfg` file ([gcode_macro START_PRINT]).
 
 **16/12/2022:**
-  - Fixed Start Gcode for PrusaSlicer / SuperSlicer (Thanks to Julien Geffray)
-  - Changed Hotend preheat to 150C° instead of 100C° in START_PRINT macro
+  - Fixed Start Gcode for PrusaSlicer / SuperSlicer (Thanks to Julien Geffray).
+  - Changed Hotend preheat to 150C° instead of 100C° in START_PRINT macro.
 
 **13/12/2022:**
-  - Fixed delete `.gitconfig` file before installing Kiauh in `Delete Flsun Builds` section
+  - Fixed delete `.gitconfig` file before installing Kiauh in [Delete Flsun Builds](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Delete-Flsun-Builds) section.
 
 **12/12/2022:**
-  - Updated `macros.cfg` file ([gcode_macro START_PRINT]) for latest Klipper changes with gcode_arcs
-  - Added how to add camera support on Speeder Pad screen in `Improve Webcams Support` section
-  - Updated `KlipperScreen.conf` file to support camera url
+  - Updated `macros.cfg` file ([gcode_macro START_PRINT]) for latest Klipper changes with gcode_arcs.
+  - Added how to add camera support on Speeder Pad screen in [Add Webcams Support](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Add-Webcams-Support) section.
+  - Updated `KlipperScreen.conf` file to support camera url.
 
 **11/12/2022:**
-  - Changes in `Install Official Builds (1 instance)` & `Install Official Builds (3 instances)` sections to install Klipper with Python 3.x as recommended
-  - Added new section to `Update V400 Motherboard Firmware (BigTreeTech SKR 3.0)`
-  - Added new BigTreeTech SKR 3.0 config files for V400
+  - Changes in [Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance)) & [Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances)) sections to install Klipper with Python 3.x as recommended.
+  - Added new section to update firmware for [V400 (BigTreeTech SKR 3.0)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(BigTreeTech-SKR-3.0)).
+  - Added new BigTreeTech SKR 3.0 config files for V400.
