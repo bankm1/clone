@@ -1,13 +1,16 @@
+**27/06/2023:**
+  - Updated `macros.cfg` files to support new PID menu on KlipperScreen.
+
 **25/06/2023:**
   - Added [Use BigTreeTech KNOMI](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-BigTreeTech-KNOMI) section.
 
 **24/06/2023:**
   - Added Wiki for more visibilities.
   - Added configurations files for V400 and MKS Nano V3.0/V3.1.
-  - Updated macros.cfg files.
+  - Updated `macros.cfg` files.
 
 **22/05/2023:**
-  - Updated macros.cfg files to support new PID menu on KlipperScreen.
+  - Updated `macros.cfg` files to support new PID menu on KlipperScreen.
 
 **17/04/2023:**
   - Improved all files.
