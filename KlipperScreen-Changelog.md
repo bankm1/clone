@@ -1,14 +1,21 @@
+**26/06/2023:**
+- Latest KlipperScreen commits.
+- Fixed `Unknown command` for non V400 printers.
+
 **22/05/2023:**
-- Latest KlipperScreen commits / Added new PID section in Calibrations menu.
+- Latest KlipperScreen commits.
+- Added new PID section in Calibrations menu.
 
 **18/05/2023:**
-- Latest KlipperScreen commits / Added support for BigTreeTech Pad7 (theme and touch sound).
+- Latest KlipperScreen commits.
+- Added support for BigTreeTech Pad7 (theme and touch sound).
 
 **10/03/2023:**
 - Latest KlipperScreen commits.
 
 **17/02/2023:** 
-- Improved menu and Z Calibrate Panel / Latest KlipperScreen commits.
+- Latest KlipperScreen commits.
+- Improved menu and Z Calibrate Panel.
 
 **11/12/2022:**
 - Latest KlipperScreen commits.
@@ -23,19 +30,22 @@
 - Latest KlipperScreen commits.
 
 **27/11/2022:**
-- Latest KlipperScreen commits / Improvements.
+- Latest KlipperScreen commits.
+- Improvements.
 
 **24/11/2022:**
 - Latest KlipperScreen commits.
 
 **23/11/2022:**
-- Latest KlipperScreen commits / Fixed Reprint button when print is cancelling.
+- Latest KlipperScreen commits.
+- Fixed Reprint button when print is cancelling.
 
 **21/11/2022:**
 - Latest KlipperScreen commits.
 
 **18/11/2022:**
-- Latest KlipperScreen commits / Added possibility to reset Z-Offset on Z Calibration menu.
+- Latest KlipperScreen commits.
+- Added possibility to reset Z-Offset on Z Calibration menu.
 
 **16/11/2022:**
 - Added support for printers icons on printer select screen.
@@ -83,16 +93,21 @@
 - Improvements.
 
 **28/08/2022:**
-- Latest KlipperScreen commits / Power on Hotend LED when calibrate Z-Offset.
+- Latest KlipperScreen commits.
+- Power on Hotend LED when calibrate Z-Offset.
 
 **17/08/2022:**
-- Added Home button in Z Calibrate menu / Translate Input Shaper menu / Improvements.
+- Added Home button in Z Calibrate menu.
+- Translate Input Shaper menu.
+- Improvements.
 
 **16/08/2022:**
-- Improved moves speeds / Improved French translation.
+- Improved moves speeds.
+- Improved French translation.
 
 **14/08/2022:**
-- Improved extrude/retract speeds / Improved French translation.
+- Improved extrude/retract speeds.
+- Improved French translation.
 
 **13/08/2022:**
 - Latest KlipperScreen commits
