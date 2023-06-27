@@ -1,5 +1,5 @@
 **27/06/2023:**
-  - Updated `macros.cfg` files to support new PID menu on KlipperScreen.
+  - Updated `macros.cfg` files to support new PID calibration on Keypad on KlipperScreen.
 
 **25/06/2023:**
   - Added [Use BigTreeTech KNOMI](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-BigTreeTech-KNOMI) section.
