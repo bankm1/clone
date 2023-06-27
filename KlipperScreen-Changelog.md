@@ -1,6 +1,6 @@
 **26/06/2023:**
 - Latest KlipperScreen commits.
-- Fixed `Unknown command` for non V400 printers.
+- Fixed `Unknown command` for printers other than V400.
 
 **22/05/2023:**
 - Latest KlipperScreen commits.
