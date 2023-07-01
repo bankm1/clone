@@ -1,4 +1,6 @@
-<img src="https://user-images.githubusercontent.com/12702322/196842330-e200350d-496f-4a1b-a8f7-1793d781dccb.jpg" width="800">
+<p align="center">
+<img src="https://user-images.githubusercontent.com/12702322/196842330-e200350d-496f-4a1b-a8f7-1793d781dccb.jpg" width="600">
+</p>
 
 <br />
 
