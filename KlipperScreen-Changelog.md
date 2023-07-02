@@ -3,8 +3,6 @@
 - Calibrate: Use the new method manual_probe is_active to improve detection of status.
 - Fixes on Main Menu.
 
-…ction of status
-
 **27/06/2023:**
 - Menus reorganization.
 - Added PID calibrate to the keypad with possibility to select temperature.
