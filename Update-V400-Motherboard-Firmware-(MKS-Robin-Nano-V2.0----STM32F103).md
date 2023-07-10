@@ -32,7 +32,7 @@ To update firmware, follow these instructions:
 
 - Get the firmware named `Robin_nano35.bin` in `/home/pi/klipper/out/` directory (on the left part of MobaXterm).
 
-- Copy it to the root of an microSD card formatted in FAT32 and an allocation size of 4096.
+- Copy it to the root of an microSD card formatted in FAT32 and an allocation size of 4096. Use a small size like 128MB or 256MB for microSD because some motherboards do not support microSD with large capacity for flash.
 
 - Insert the microSD card into the motherboard then turn on the printer.
 
