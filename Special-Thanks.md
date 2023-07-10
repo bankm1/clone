@@ -5,6 +5,7 @@ Special Thanks to:
 - [NERO 3D](https://www.youtube.com/channel/UCmV40QWkVeRs_nAvEOE_P-g) for his tips about Input Shaper with a Raspberry Pi Pico.
 - [ManuMod](https://github.com/ManuMod) for his tips about symlink on USB-Disk folder.
 - [Desuuuu](https://github.com/Desuuuu/klipper-macros) & [danorder](https://github.com/danorder) for the basics of some macros.
+- [ellis3dp.com](https://ellis3dp.com/) for some macros.
 - [Jonny Lissoos](https://www.facebook.com/JonnyEL972) for his Timelapse instruction PDF.
 - [Iago Diaz](https://www.facebook.com/iago.diaz.90) & [Mathieu Chantome](https://www.facebook.com/mathieu.chantome) for their tests.
 - [AbomShep](https://github.com/AbomShep) for his tips to connect multiple printers on one board.
