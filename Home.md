@@ -25,3 +25,7 @@ Before using Klipper please read this documentations:
 - Mainsail (Web Interface): https://docs.mainsail.xyz/
 - KlipperScreen (Screen Interface): https://klipperscreen.readthedocs.io/
 
+<br />
+
+You can also find a Youtube video from [Mat 3D](https://www.youtube.com/@craftingmat5425) for the full installation process here: https://youtu.be/RoReOf8sMDI
+
