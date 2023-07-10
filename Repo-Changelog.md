@@ -1,5 +1,6 @@
 **10/07/2023:**
-  - Updated `macros.cfg` to replace M109/M190 with TEMPERATURE_WAIT. This just makes Klipper resume immediately after reaching temp. Otherwise it waits for the temperature to stabilize.
+  - Updated `macros.cfg` to replace M109/M190 with TEMPERATURE_WAIT.
+    This just makes Klipper resume immediately after reaching temp. Otherwise it waits for the temperature to stabilize.
 
 **27/06/2023:**
   - Updated `macros.cfg` files to support new PID calibration on Keypad on KlipperScreen.
