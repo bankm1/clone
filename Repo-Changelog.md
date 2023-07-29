@@ -1,3 +1,6 @@
+**29/07/2023:**
+  - Updated `macros.cfg` to fix "Move out of range" message during PIDs.
+
 **10/07/2023:**
   - Updated `macros.cfg` to replace M109/M190 with TEMPERATURE_WAIT. <br />
     This just makes Klipper resume immediately after reaching temp. Otherwise it waits for the temperature to stabilize.
