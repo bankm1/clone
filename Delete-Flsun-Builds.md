@@ -41,5 +41,5 @@ To upgrade to official builds, it's necessary to uninstall the existing builds b
     sudo rm ~/savedVariables1.cfg && rm ~/savedVariables2.cfg && rm ~/savedVariables3.cfg
     ```
     ```
-    sudo rm -rf ~/.cache && rm -rf ~/.gnupg && rm -rf ~/.local && rm -rf ~/.config && rm -rf ~/.dbus
+    sudo rm -rf ~/.cache && rm -rf ~/.gnupg && rm -rf ~/.local && rm -rf ~/.config && rm -rf ~/.dbus && rm -rf ~/.gitconfig
     ```
