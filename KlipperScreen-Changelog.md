@@ -1,3 +1,30 @@
+**02/08/2023:**
+- fine_tune: Split speed and flow selectors close.
+- Added parameter to labels to silence IDE warnings.
+- Reduced the use of contextlib.
+- screen: removed panel subscription.
+- job_status: Refactor to improve efficiency.
+- job_status: Changed progress percentage to time-based instead of file-based.
+- job_status: Fixed screen overflow on small screens.
+- job_status: Tweaks to the calc of time remaining.
+- screen_panel: format_time round minutes since seconds are only shown with less than a minute.
+- screen: Translate dpms failed and save settings after disabling it.
+- screen: Simplify panel loading.
+- screen: Make show_panel parameters more clear.
+- screen: Changes in printer initialization to prevent loading main to early.
+- Changes in how the config is validated. Now it validates in steps:
+  - 1 defaults
+  - 2 user settings
+  - 3 user includes
+  - 4 auto-generated section
+
+  Unknown keys will be removed from the auto-generated section if no other errors are found detect and warn about missing newlines in headers.
+- move: Added a failsafe for velocity.
+- macros: Fixed default parameters.
+- Removed unnecessary params from labels.
+- build(deps): bump websocket-client from 1.6.0 to 1.6.1.
+- Updated translations.
+
 **29/07/2023:**
 - Avoid re-capitalizing names that already include uppercase letters. This improves the presentation of names like "TMC2209", etc. when the user has manually capitalized the name.
 - Use title case instead of only capitalizing the first character.
