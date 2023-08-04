@@ -1,3 +1,9 @@
+**04/08/2023:**
+- job_status: Fixed remaining times.
+- style: Reduced the opacity of disabled buttons (better feedback).
+- keypad: Fixed calibrate pid not showing sometimes.
+- Updated translations.
+
 **02/08/2023:**
 - fine_tune: Split speed and flow selectors close.
 - Added parameter to labels to silence IDE warnings.
