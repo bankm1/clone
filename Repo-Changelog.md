@@ -1,3 +1,6 @@
+**14/08/2023:**
+  - Updated [Update V400 Motherboard Firmware (BigTreeTech SKR 3.0))](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(BigTreeTech-SKR-3.0)) section for STM32H723 version.
+
 **29/07/2023:**
   - Updated `macros.cfg` to fix "Move out of range" message during PIDs.
 
