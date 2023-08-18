@@ -42,7 +42,7 @@ It's possible to improve Webcams support and in particular the framerate by unin
 
 - After restart, go to your Mainsail Web interface then click on `Machine` tab.
 
-- Open the `moonraker.conf` file and and add the following lines at the end of the file:
+- Open the `moonraker.conf` file and add the following lines at the end of the file:
     ```
     [update_manager crowsnest]
     type: git_repo
