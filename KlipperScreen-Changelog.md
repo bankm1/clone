@@ -1,3 +1,27 @@
+**19/08/2023:**
+- Add butttons for vertical scrollbars fixes.
+- bed_level: Fixed center button not reporting rotation and reduce icon size fixes.
+- menu: Rename KS settings to KlipperScreen.
+- Define a minimum python version.
+- job_status: Fixup progress initialization if restarted during print.
+- extrude: Show during printing but disable buttons during printing, this allows disabling and checking the filament sensor.
+- move: Settings button relocation for vertical mode.
+- system and splash: Add ignore inhibitors to reboot and shutdown.
+- Refactor tempstore initialization.
+- base_panel: Improvement.
+- Removes __main__ it makes duplicates of searchs and it's annoying.
+- Use callbacks to disable and enable buttons to improve user feedback.
+- klippygcodes: Simplify and remove some alias that are irrelevant.
+- printer: Save and use available commands.
+- main_menu: Allow closing the keypad with the back button.
+- screen: Reinit if necessary, it does make a noticeable difference in slow hardware.
+- moonraker Compat: create system-dependencies.
+- screen: Preload most used panels.
+- camera: Requirements fix for debian bookworm.
+- camera: Add support for moonraker cameras, deprecates camera_url. This also adds support for flipping and rotation (configured in Moonraker).
+- css: Simplify graph_labels.
+- Updated documentation.
+
 **04/08/2023:**
 - job_status: Fixed remaining times.
 - style: Reduced the opacity of disabled buttons (better feedback).
