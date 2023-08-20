@@ -1,5 +1,9 @@
+**20/08/2023:**
+- Added support for Spoolman.
+- Updated documentation.
+
 **19/08/2023:**
-- Add butttons for vertical scrollbars fixes.
+- Add buttons for vertical scrollbars fixes.
 - bed_level: Fixed center button not reporting rotation and reduce icon size fixes.
 - menu: Rename KS settings to KlipperScreen.
 - Define a minimum python version.
