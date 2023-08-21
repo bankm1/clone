@@ -1,5 +1,5 @@
 **21/08/2023:**
-- Fix compilation settings for Nano V2.1 Clone GD32F303 (Thanks to KORSiRO).
+- Fixed compilation settings for Nano V2.1 Clone GD32F303 (Thanks to KORSiRO).
 
 **14/08/2023:**
   - Updated [Update V400 Motherboard Firmware (BigTreeTech SKR 3.0))](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-V400-Motherboard-Firmware-(BigTreeTech-SKR-3.0)) section for STM32H723 version.
