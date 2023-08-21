@@ -13,7 +13,7 @@ To update firmware, follow these instructions:
     ```
 - Move on the menu with the `Up` and `Down` keys of your keyboard and validate the selected item with the `Enter` key and select these settings:
 
-![Capture d’écran 2022-12-12 à 02 59 51](https://github-production-user-asset-6210df.s3.amazonaws.com/12702322/240206302-05c5c992-2c8f-4b98-ac5d-e410f2018485.png)
+  <img width="902" alt="240206302-05c5c992-2c8f-4b98-ac5d-e410f2018485" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/f9d285a3-567b-45a4-ba62-f783ee27af93">
 
 - Then on your keyboard press the `Q` key then `Y` to save configuration.
 
