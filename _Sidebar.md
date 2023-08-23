@@ -1,3 +1,5 @@
+![Sans titre-2](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/2be14c43-7a34-4dc8-9ea8-0021317fb66f)
+
 ## Informations
 > **• [About](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki)** <br />
 > **• [Repo Changelog](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Repo-Changelog)** <br />
