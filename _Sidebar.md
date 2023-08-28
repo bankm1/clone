@@ -49,5 +49,7 @@
 > **• [Change SSH Welcome Message and Cleanup Files](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-SSH-Welcome-Message-and-Cleanup-Files)** <br />
 > **• [Set a Static IP Address](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Set-a-Static-IP-Address)** <br />
 > **• [Change Boot Logo](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Boot-Logo)** <br />
+## STL Files
+> **• [Printables](https://www.printables.com/@Guilouz/models)** <br />
 
 **[Special Thanks](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Special-Thanks)** <br />
