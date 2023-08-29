@@ -1,3 +1,10 @@
+**29/08/2023:**
+- Spoolman: Clear filter buton.
+- main: temp: Heater list smaller slider.
+- klippygtk: Button find box with find_widget.
+- job_status: Click thumbnail for fullscreen thumbnail.
+- wayland: Do not run xset, wayland needs another solution.
+
 **27/08/2023:**
 - klippyGtk: Fixup possible issues with spinner and busy state.
 - macros: Hide load and unload (use them in the extrude panel).
