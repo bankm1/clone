@@ -1,3 +1,14 @@
+**03/08/2023:**
+- screen: Fix Screensaver shows even when disabled when not using dpms.
+- camera: Fix camera not showing during printing.
+- job_status: Patch print_time estimating too early.
+- job_status: Fix E225.
+- Pause will auto-open extrude menu.
+- macros: Hide the panel if there are no elegible macros.
+- dialogs: Simplify dialog calls, fix layout issue.
+- spoolman: Change initialization to be equal to the rest of components.
+- Updated translations.
+
 **29/08/2023:**
 - Spoolman: Clear filter buton.
 - main: temp: Heater list smaller slider.
