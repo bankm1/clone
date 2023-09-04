@@ -1,9 +1,9 @@
-**04/08/2023:**
+**04/09/2023:**
 - dialogs: Remove steppers since they cause issues.
 - rest: Add timeout parameter for system update refresh.
 - Updated translations.
 
-**03/08/2023:**
+**03/09/2023:**
 - screen: Fix Screensaver shows even when disabled when not using dpms.
 - camera: Fix camera not showing during printing.
 - job_status: Patch print_time estimating too early.
