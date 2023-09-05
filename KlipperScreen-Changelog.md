@@ -1,3 +1,8 @@
+**05/09/2023:**
+- Make extrude panel on pause optional.
+- docs: Add title to the preheat note.
+- Updated translations.
+
 **04/09/2023:**
 - dialogs: Remove steppers since they cause issues.
 - rest: Add timeout parameter for system update refresh.
