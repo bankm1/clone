@@ -4,6 +4,8 @@ Note: A microSD card of at least 32 GB is required.
 
 - Download this restoration image and unzip it: <a href="https://drive.google.com/file/d/11FraKdFJ5tIX5uzo8qZxaVx9p5Q_Lzoa/view?usp=share_link" target="_blank">Speeder Pad Restoration Image V1.2</a>
 
+  ⚠ **Latest V1.4 image no longer allows SSH access, please use V1.2**
+
 - Download and install Raspberry Pi Imager here: https://www.raspberrypi.com/software/
 
 - Launch Raspberry Pi Imager:
