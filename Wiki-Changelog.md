@@ -1,4 +1,6 @@
 **09/009/2023:**
+- Added new [Use Klipper TMC Autotune](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Klipper-TMC-Autotune) section.
+
 - Updated `printer.cfg` files for Super Racer:
   - Improved checking of heating elements.
   
