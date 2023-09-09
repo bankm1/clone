@@ -8,6 +8,7 @@
 - Updated `printer.cfg` files for V400:
   - Improved checking of heating elements.
   - Switching microsteps to 64 (If you encounter an error while measuring the resonances. Replace the microsteps to 16 just for the duration of the test).
+  - Improved max speed and max acceleration.
   - Improved motors current.
   - Switching drivers to spreadCycle mode for greater torque and more precision at high speed. Motors may make more noise but this is not abnormal.
   - Preconfigured settings to use `Klipper TMC Autotune` extension.
