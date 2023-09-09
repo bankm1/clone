@@ -130,6 +130,19 @@ You can use ADXL345 with FLSUN Speeder Pad for measuring Resonances via USB with
     ```
 - You should get some baseline numbers for the noise of accelerometer on the axes (should be somewhere in the range of ~1-100). Too high axes noise (e.g. 1000 and more) can be indicative of the sensor issues, problems with its power, or too noisy imbalanced fans.
 
-- To measure the resonances, see documentation here: <a href="https://www.klipper3d.org/Measuring_Resonances.html" target="blank">Measuring Resonances | Klipper</a>
+- To measure the resonances on X axis run `ADXL_AXE_X` macro.
+
+- To measure the resonances on Y axis run `ADXL_AXE_Y` macro.
+
+<br />
+
+⚠ **If you encounter an error while measuring the resonances. Replace microsteps to 16 in `printer.cfg` file just for the duration of the test.**
+
+<br />
 
 **Note:** After tests, it's better to disable the ADXL by commenting out the `[include adxl345_pico.cfg]` line again.
+
+
+See more documentation here: <a href="https://www.klipper3d.org/Measuring_Resonances.html" target="blank">Measuring Resonances | Klipper</a>
+
+<br />
