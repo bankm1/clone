@@ -2,6 +2,8 @@ Klipper TMC autotune is an extension for automatic configuration and tuning of T
 
 This extension calculates good values for most registers of TMC stepper motor drivers, given the motor's datasheet information and user selected tuning goal.
 
+<u>Note:</u> Only for FLSUN V400.
+
 ## Installation
 
 - To install this extension, run the installation script using the following command over SSH. This script will download this GitHub repository in home directory, and symlink the files in the Klipper extras folder:
