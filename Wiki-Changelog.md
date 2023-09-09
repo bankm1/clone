@@ -1,3 +1,17 @@
+**09/009/2023:**
+- Updated `printer.cfg` files for Super Racer:
+  - Improved checking of heating elements.
+  
+- Updated `printer.cfg` files for V400:
+  - Improved checking of heating elements.
+  - Switching microsteps to 64 (If you encounter an error while measuring the resonances. Replace the microsteps to 16 just for the duration of the test).
+  - Improved motors current.
+  - Switching drivers to spreadCycle mode for greater torque and more precision at high speed. Motors may make more noise but this is not abnormal.
+  - Preconfigured settings to use `Klipper TMC Autotune` extension.
+  
+- Updated `macros.cfg` files for V400:
+  - Preconfigured settings to use BigTreeTech KNOMI.
+
 **21/08/2023:**
 - Fixed compilation settings for Nano V2.1 Clone GD32F303 (Thanks to KORSiRO).
 
