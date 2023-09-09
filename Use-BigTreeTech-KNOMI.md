@@ -56,72 +56,61 @@ It include customized UI and a fix (from Surion79) to avoid errors with G28 and 
 
 * Go to your Mainsail Web interface then click on `Machine` tab.
 
-* Open the `macros.cfg` file and add this macro:
+* Open the `macros.cfg` file and enable this section like that:
 
     ```
-    [gcode_macro _KNOMI_STATUS]
-    variable_homing: False
-    variable_probing: False
-    gcode:
-    ```
+    ##################################################
+    # KNOMI
+    ##################################################
 
-* With this macro, it is now possible to set the status wherever it's needed.
+    # Enable this section if Knomi is used
 
-* To activate the Homing function of KNOMI, it's necessary to place this code on all your G28 commands such as:
-
-    ```
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
-    G28
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
-    ```
-* Here is the list of macros in which a G28 is present:
-
-    ```
-    START_PRINT
-    END_PRINT
-    CANCEL_PRINT
-    Z_OFFSET_CALIBRATION
-    ENDSTOPS_CALIBRATION
-    DELTA_CALIBRATION
-    BED_LEVELING
-    PID_BED
-    PID_HOTEND
-    ```
-
-    **Note:** If you use `homing_override` function, it's not needed to replace all G28 commands, just place this code such as:
-
-    ```
     [homing_override]
     gcode:
+      SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
+      G28
+      SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
+
+
+    [gcode_macro _KNOMI_STATUS] 
+    variable_homing: False  
+    variable_probing: False  
+    gcode:
+    ```
+
+* And enable this line in `Calibrations` section:
+
+  * In `Z_OFFSET_CALIBRATION` macro such as:
+
+    ```
+    [gcode_macro Z_OFFSET_CALIBRATION]
     ...
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
-    G28
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
+      SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True  # Enable if Knomi is used
+      PROBE_CALIBRATE
+      SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False  # Enable if Knomi is used
     ...
     ```
 
-* The probe status must also be defined in `Z_OFFSET_CALIBRATION` macro such as:
+  * In `DELTA_CALIBRATION` macro such as:
 
     ```
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
-    PROBE_CALIBRATE
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
+    [gcode_macro DELTA_CALIBRATION]
+    ...
+      SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True  # Enable if Knomi is used
+      DELTA_CALIBRATE
+      SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False  # Enable if Knomi is used
+    ...
     ```
 
-* In `DELTA_CALIBRATION` macro such as:
+  * And in `BED_LEVELING` macro such as:
 
     ```
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
-    DELTA_CALIBRATE
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
-    ```
-
-* And in `BED_LEVELING` macro such as:
-
-    ```
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True
-    BED_MESH_CALIBRATE
-    SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False
+    [gcode_macro BED_LEVELING]
+    ...
+      SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=True  # Enable if Knomi is used
+      BED_MESH_CALIBRATE
+      SET_GCODE_VARIABLE MACRO=_KNOMI_STATUS VARIABLE=homing VALUE=False  # Enable if Knomi is used
+    ...
     ```
 
 * Once done, click on `SAVE & RESTART` at the top right to save the file.
