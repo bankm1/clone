@@ -51,4 +51,18 @@ This extension calculates good values for most registers of TMC stepper motor dr
 
 - Once done, click on `SAVE & RESTART` at the top right to save the file.
 
+- Open the `moonraker.conf` file and add the following lines at the end of the file:
+
+    ```
+    [update_manager Klipper TMC Autotune]
+    type: git_repo
+    channel: dev
+    path: ~/klipper_tmc_autotune
+    origin: https://github.com/andrewmcgr/klipper_tmc_autotune.git
+    managed_services: klipper
+    primary_branch: main
+    install_script: install.sh
+    ```
+- Once done, click on `SAVE & RESTART` at the top right to save the file.
+
 <br />
