@@ -68,3 +68,7 @@ This extension calculates good values for most registers of TMC stepper motor dr
 - Once done, click on `SAVE & RESTART` at the top right to save the file.
 
 <br />
+
+See more info here: <a href="https://github.com/andrewmcgr/klipper_tmc_autotune" target="blank">Klipper TMC Autotune | Github</a>
+
+<br />
