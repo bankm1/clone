@@ -1,3 +1,9 @@
+**12/09/2023:**
+- docs: Lots of updates.
+- screen: Revert preload, as it may cause unexpected issues.
+- printer_init: Dump config to help debug issues.
+- macros: Fix possible issue when loading macro.
+
 **05/09/2023:**
 - Make extrude panel on pause optional.
 - docs: Add title to the preheat note.
