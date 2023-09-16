@@ -1,3 +1,11 @@
+**16/09/2023:**
+- screen: exception info now includes a traceback.
+- locales: dialog change continue to accept.
+- shaper: fix issue with re.
+- fix locales fusion conflict.
+- docs: add g2d_23 log meesage since it's a common source of questions.
+- docs: update to try avoid a common missuses of the docs.
+
 **12/09/2023:**
 - docs: Lots of updates.
 - screen: Revert preload, as it may cause unexpected issues.
