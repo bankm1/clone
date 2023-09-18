@@ -1,3 +1,6 @@
+**18/09/2023:**
+- screen: dialogs should call fullscreen too for use inside DEs.
+
 **16/09/2023:**
 - screen: exception info now includes a traceback.
 - locales: dialog change continue to accept.
