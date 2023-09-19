@@ -1,3 +1,6 @@
+**19/09/2023:**
+- move: fix for max_z velocity too low for the gtk adjustment.
+
 **18/09/2023:**
 - screen: dialogs should call fullscreen too for use inside DEs.
 
