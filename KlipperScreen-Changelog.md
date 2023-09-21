@@ -1,3 +1,6 @@
+**22/09/2023:**
+- popups: do not auto-close on menu back and do auto-close on screensaver trigger.
+
 **19/09/2023:**
 - move: fix for max_z velocity too low for the gtk adjustment.
 
