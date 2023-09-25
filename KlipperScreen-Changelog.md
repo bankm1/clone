@@ -1,5 +1,5 @@
 **25/09/2023:**
-- Added support for LED light control. moonraker.conf file must be updated with the new one.
+- Added support for LED light control. klipperscreen.conf file must be updated with the new one.
 - Added moonraker warnings.
 
 **22/09/2023:**
