@@ -1,6 +1,6 @@
 ![Neopixels](https://user-images.githubusercontent.com/12702322/189089546-0705b277-79d4-4a16-bd79-75cb2c6bc493.png)
 
-**Available modes with macros:**
+**NeoPixels can be controlled from the screen on the NeoPixels menu or with these macros:**
 
 - Turn On Neopixels with `NEOPIXEL_ON` macro
 - Turn Off Neopixels with `NEOPIXEL_OFF` macro
