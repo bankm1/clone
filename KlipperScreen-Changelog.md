@@ -1,3 +1,6 @@
+**25/09/2023:**
+- Added support for LED light control. moonraker.conf file must be updated with the new one.
+
 **22/09/2023:**
 - popups: do not auto-close on menu back and do auto-close on screensaver trigger.
 
