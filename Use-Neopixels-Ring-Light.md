@@ -51,10 +51,22 @@
 
 - Go to your Mainsail Web interface then click on `Machine` tab.
 
-- Then import the `KlipperScreen.conf` file located in `NeoPixels` folder of the pack (make sure you get the correct version V400 or Super Racer in the respective folders).
+- Open the `printer.cfg` file and modify the following lines by removing the `#` at the very beginning:
 
-- Open the `printer.cfg` file and modify the following line by removing the `#` at the very beginning:
+    ```
+    #[neopixel NeoPixels]
+    #pin: PB2
+    #chain_count: 34
+    #color_order: GRB
+    #initial_RED: 1.0
+    #initial_GREEN: 1.0
+    #initial_BLUE: 1.0
+    ```
+
+- And if you want some macros to control your NeoPixels modify the following line by removing the `#` at the very beginning:
+
     ```
     [include neopixels.cfg]  #Enable if you want to use Neopixels
     ```
+
 - Once done, click on `SAVE & RESTART` at the top right to save the file.
