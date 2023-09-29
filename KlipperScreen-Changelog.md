@@ -1,3 +1,10 @@
+**29/09/2023:**
+- menu: allow users to unset variables for replacing panels.
+- installer: call python3.
+- Check requirements in the installer.
+- Updated requirements.
+- Updated translations.
+
 **25/09/2023:**
 - Added support for LED light control. klipperscreen.conf file must be updated with the new one.
 - Added moonraker warnings.
