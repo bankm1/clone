@@ -1,3 +1,6 @@
+**01/10/2023:**
+- spoolman: fix for spools defined with no material or color fixes.
+
 **29/09/2023:**
 - menu: allow users to unset variables for replacing panels.
 - installer: call python3.
