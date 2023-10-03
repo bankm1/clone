@@ -1,3 +1,10 @@
+**03/10/2023:**
+- docs: layer progress add Cura and IdeaMaker.
+- docs: clarify why some macros are no longer visible.
+- printer: add macro list to be used for menu enable, this should improve multi-printer separation.
+- menu: refactor for efficiency.
+- Update translations.
+
 **01/10/2023:**
 - spoolman: fix for spools defined with no material or color fixes.
 - camera: hide log msg that distracts from the real issue.
