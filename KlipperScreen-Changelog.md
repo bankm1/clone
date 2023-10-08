@@ -1,3 +1,7 @@
+**08/10/2023:**
+- job_status and print: revise the size of the thumbnail close.
+- Updated translations.
+
 **03/10/2023:**
 - docs: layer progress add Cura and IdeaMaker.
 - docs: clarify why some macros are no longer visible.
