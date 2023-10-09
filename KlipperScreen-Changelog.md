@@ -1,3 +1,10 @@
+**09/10/2023:**
+- docs: android add a helper section for first-start issues.
+- bed_level: hotfix.
+- changelog: update breaking changes.
+- config: deprecate old configs.
+- styles: extend extruder icons to 0-11.
+
 **08/10/2023:**
 - job_status and print: revise the size of the thumbnail close.
 - Updated translations.
