@@ -1,4 +1,7 @@
 **14/10/2023:**
+- led: better implementation of the white channel.
+- led: make the ON preset change only available colors.
+- led: do not round it's unnecessary.
 - layout: spoolman fixes for vertical mode.
 - layout: always set dialogs size (fullscreen does not always work).
 - layout: fix issues.
