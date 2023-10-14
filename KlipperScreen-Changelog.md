@@ -1,3 +1,13 @@
+**14/10/2023:**
+- layout: spoolman fixes for vertical mode.
+- layout: always set dialogs size (fullscreen does not always work).
+- layout: fix issues.
+- job_status: fix rounding to 100.
+- job_status: fix issue with thumbnail at low resolutions.
+- docs: add nano editor commands for file edits.
+- docs: clarify that the fix is for raspberry.
+- docs: update PS thumbnail screenshot.
+
 **09/10/2023:**
 - docs: android add a helper section for first-start issues.
 - bed_level: hotfix.
