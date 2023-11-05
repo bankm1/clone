@@ -1,3 +1,14 @@
+**05/11/2023:**
+- print: fix layout on small screens
+- layout: remove the margin as it's very useful on small screens
+- deps: update pycairo
+- exclude: fix layout
+- Revert "screen: detect Desktop environment"
+- config: fix screw_rotation not in validator
+- lint fixes
+- Update docs
+- Update translations
+
 **14/10/2023:**
 - led: better implementation of the white channel.
 - led: make the ON preset change only available colors.
