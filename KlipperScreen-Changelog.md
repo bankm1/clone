@@ -1,5 +1,5 @@
 **18/11/2023:**
-- Improved themes and re-enabled background.
+- Improved themes and re-enabled background. Re-select your correct theme.
 - Desktop environment users should be out of fullscreen.
 - Logging rollover improvements.
 - Wifi: simplify channel identification and add 3Ghz and 6Ghz frequency bands.
