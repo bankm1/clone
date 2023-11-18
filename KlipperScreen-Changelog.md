@@ -1,3 +1,12 @@
+**18/11/2023:**
+- Improved themes and re-enabled background.
+- Desktop environment users should be out of fullscreen.
+- Logging rollover improvements.
+- Wifi: simplify channel identification and add 3Ghz and 6Ghz frequency bands.
+- Initial notifications panel.
+- Updated docs.
+- Updated translations.
+
 **05/11/2023:**
 - print: fix layout on small screens
 - layout: remove the margin as it's very useful on small screens
