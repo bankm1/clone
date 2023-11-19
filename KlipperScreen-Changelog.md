@@ -1,8 +1,12 @@
+**19/11/2023:**
+- Fix fullscreen issue when setting width or height in config for non-desktop machines.
+- wifi: avoid wwan close.
+
 **18/11/2023:**
 - Improved themes and re-enabled background. Re-select your correct theme.
 - Desktop environment users should be out of fullscreen.
 - Logging rollover improvements.
-- Wifi: simplify channel identification and add 3Ghz and 6Ghz frequency bands.
+- wifi: simplify channel identification and add 3Ghz and 6Ghz frequency bands.
 - Initial notifications panel.
 - Updated docs.
 - Updated translations.
