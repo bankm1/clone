@@ -1,3 +1,8 @@
+**27/11/2023:**
+- wifi: fix
+- wifi: add icons
+- wifi: networkmanager signal strength is not dbm
+
 **19/11/2023:**
 - Fix fullscreen issue when setting width or height in config for non-desktop machines.
 - wifi: avoid wwan close.
