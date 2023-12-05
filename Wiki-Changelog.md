@@ -1,4 +1,7 @@
-**09/009/2023:**
+**05/12/2023:**
+- Updated `macros.cfg` files to improve M600 macro.
+
+**09/09/2023:**
 - Added new [Use Klipper TMC Autotune](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-Klipper-TMC-Autotune) section.
 - Updated [Use BigTreeTech KNOMI](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Use-BigTreeTech-KNOMI) section.
 
