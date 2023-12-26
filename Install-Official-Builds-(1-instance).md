@@ -54,7 +54,8 @@ Note: Installation may take several minutes.
     origin: https://github.com/Guilouz/KlipperScreen-Flsun-Speeder-Pad.git
     virtualenv: ~/.KlipperScreen-env
     requirements: scripts/KlipperScreen-requirements.txt
-    install_script: scripts/KlipperScreen-install.sh
+    system_dependencies: scripts/system-dependencies.json
+    managed_services: KlipperScreen
     ```
 - Once done, click on `SAVE & RESTART` at the top right to save the file.
 
