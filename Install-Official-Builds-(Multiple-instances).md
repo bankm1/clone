@@ -49,6 +49,13 @@ In this section, we will install 3 instances but you can install 2 if you want (
     ./KlipperScreen/scripts/KlipperScreen-install.sh
     ```
 
+> [!WARNING]
+> If you have an issue when installing KlipperScreen, use this command:
+
+  ```
+  ./KlipperScreen/scripts/KlipperScreen-install-fix.sh
+  ```
+
 Note: Installation may take several minutes.
 
 - When it's done, enter this commands (one at a time):
