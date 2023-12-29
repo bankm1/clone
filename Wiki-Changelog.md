@@ -1,3 +1,6 @@
+**29/12/2023:**
+- Updated [Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance)) and [Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances)) sections with fix for issue when installing KlipperScreen.
+
 **05/12/2023:**
 - Updated `macros.cfg` files to improve M600 macro.
 
