@@ -35,7 +35,7 @@
     ./KlipperScreen/scripts/KlipperScreen-install-fix.sh
     ```
 
-Note: Installation may take several minutes.
+    Note: Installation may take several minutes.
 
 - When it's done, enter this commands (one at a time):
     ```
