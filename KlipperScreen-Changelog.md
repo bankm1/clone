@@ -1,3 +1,9 @@
+**15/01/2024:**
+- Merged all commits from official repo
+- Updated translations
+- Removed unused icons
+- Improved themes
+
 **27/11/2023:**
 - wifi: fix
 - wifi: add icons
