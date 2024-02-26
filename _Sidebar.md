@@ -46,7 +46,6 @@
 > **• [Calibrate your Printer](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Calibrate-your-Printer)** <br />
 > **• [Measure resonances with Raspberry Pi Pico](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-Raspberry-Pi-Pico)** <br />
 > **• [Measure resonances with Fysetc Portable Input Shaper](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-Fysetc-Portable-Input-Shaper)** <br />
-> **• [Measure resonances with FLSUN ADXL](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Measure-resonances-with-FLSUN-ADXL)** <br />
 
 ## Slicers Settings
 > **• [Start and End Gcode](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Start-and-End-Gcode)** <br />
