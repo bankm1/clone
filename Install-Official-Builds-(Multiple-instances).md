@@ -46,10 +46,17 @@ In this section, we will install 3 instances but you can install 2 if you want (
     sudo mv ~/KlipperScreen-Flsun-Speeder-Pad ~/KlipperScreen
     ```
     ```
+    sudo apt install python3.8-venv
+    ```
+    ```
     ./KlipperScreen/scripts/KlipperScreen-install-fix.sh
     ```
 
     Note: Installation may take several minutes.
+
+- When installer asks if you want to install KlipperScreen in standalone mode, select **Yes** by typing `Y` and confirm with `Enter`.
+
+- When installer asks to choose graphical backend, select **Xserver** by typing `X` and confirm with `Enter`.
 
 - When it's done, enter this commands (one at a time):
     ```
