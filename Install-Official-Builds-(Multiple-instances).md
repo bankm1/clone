@@ -46,12 +46,6 @@ In this section, we will install 3 instances but you can install 2 if you want (
     sudo mv ~/KlipperScreen-Flsun-Speeder-Pad ~/KlipperScreen
     ```
     ```
-    sudo apt install -y python3-pip
-    ```
-    ```
-    sudo apt install -y python3.8-venv
-    ```
-    ```
     ./KlipperScreen/scripts/KlipperScreen-install-fix.sh
     ```
 
