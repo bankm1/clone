@@ -32,12 +32,6 @@
     sudo mv ~/KlipperScreen-Flsun-Speeder-Pad ~/KlipperScreen
     ```
     ```
-    sudo apt install -y python3-pip
-    ```
-    ```
-    sudo apt install -y python3.8-venv
-    ```
-    ```
     ./KlipperScreen/scripts/KlipperScreen-install-fix.sh
     ```
 
