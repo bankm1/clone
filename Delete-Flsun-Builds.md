@@ -1,10 +1,6 @@
 To upgrade to official builds, it's necessary to uninstall the existing builds by following these instructions:
 
-- In the SSH command prompt window, enter the following command to install Kiauh:
-    ```
-    cd ~ && git clone https://github.com/th33xitus/kiauh.git
-    ```
-- Launch Kiauh by entering this command:
+- In the SSH command prompt window, launch Kiauh by entering this command:
     ```
     ./kiauh/kiauh.sh
     ```
@@ -29,17 +25,3 @@ To upgrade to official builds, it's necessary to uninstall the existing builds b
 - When it's done, go back to main menu by typing `B` then `Enter`.
 
 - Exit Kiauh by typing `Q` then `Enter`.
-
-- Enter the following commands (one at a time):
-    ```
-    sudo rm -rf ~/.moonraker_database_1 && rm -rf ~/.moonraker_database_2 && rm -rf ~/.moonraker_database_3
-    ```
-    ```
-    sudo rm -rf ~/klipper_config && rm -rf ~/klipper_logs && rm -rf ~/moonraker-timelapse
-    ```
-    ```
-    sudo rm ~/savedVariables1.cfg && rm ~/savedVariables2.cfg && rm ~/savedVariables3.cfg
-    ```
-    ```
-    sudo rm -rf ~/.cache && rm -rf ~/.gnupg && rm -rf ~/.local && rm -rf ~/.config && rm -rf ~/.dbus && rm -rf ~/.gitconfig
-    ```
