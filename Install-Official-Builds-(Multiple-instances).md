@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Make sure you have followed this [Update Ubuntu dependencies](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Ubuntu-dependencies) section before!
+
 **Note:** Multiple instances corresponds to the use of several printers on the Speeder Pad.
 
 In this section, we will install 3 instances but you can install 2 if you want (no more than 3 is recommended).
