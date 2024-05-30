@@ -4,6 +4,6 @@
     ```
 - Then this command to start the script:
     ```
-    sudo bash sp_installer1.sh
+    cd && sudo bash sp_installer1.sh
     ```
 - You will get asked to enter your current password for verification -> `flsun`.
