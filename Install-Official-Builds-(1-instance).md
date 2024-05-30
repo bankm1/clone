@@ -1,5 +1,8 @@
 **Note:** 1 instance corresponds to the use of a single printer on the Speeder Pad.
 
+> [!CAUTION]
+> Make sure you have followed this [Update Ubuntu dependencies](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Ubuntu-dependencies) section before!
+
 - Relaunch Kiauh by entering this command:
     ```
     ./kiauh/kiauh.sh
