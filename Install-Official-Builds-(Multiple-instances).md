@@ -46,7 +46,7 @@ In this section, we will install 3 instances but you can install 2 if you want (
     sudo mv ~/KlipperScreen-Flsun-Speeder-Pad ~/KlipperScreen
     ```
     ```
-    ./KlipperScreen/scripts/KlipperScreen-install-fix.sh
+    ./KlipperScreen/scripts/KlipperScreen-install.sh
     ```
 
     Note: Installation may take several minutes.
