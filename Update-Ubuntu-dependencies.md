@@ -1,22 +1,9 @@
-- In the SSH command prompt window, enter the following command to download updates list (you will need to enter your user password):
+- In the SSH command prompt window, enter the following command to download install script:
     ```
-    sudo apt update
+    curl https://raw.githubusercontent.com/Guilouz/Klipper-Flsun-Speeder-Pad/main/Downloads/sp_installer1.sh
     ```
-- Then this command to install all of them:
+- Then this command to start the script:
     ```
-    sudo apt full-upgrade -y
+    sudo bash sp_installer1.sh
     ```
-- Then remove not needed dependencies if present (one command at a time):
-    ```
-    sudo apt autoremove
-    ```
-    ```
-    sudo apt autoclean
-    ```
-    ```
-    sudo apt clean
-    ```
-- And this command to reboot:
-    ```
-    sudo reboot
-    ```
+- You will get asked to enter your current password for verification -> `flsun`.
