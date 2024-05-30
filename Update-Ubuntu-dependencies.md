@@ -8,4 +8,4 @@
     ```
 - You will get asked to enter your current password for verification -> `flsun`.
 
-- AAfter completion, your Speeder Pad will restart, log back into the SSH session.
+- After completion, your Speeder Pad will restart, log back into the SSH session.
