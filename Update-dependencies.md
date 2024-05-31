@@ -62,6 +62,10 @@
     ```
     nmcli device status
     ```
+
+    <img width="429" alt="Capture d’écran 2024-05-31 à 12 20 43" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/8f336505-2673-45f7-828c-82ea0f8ad7cc">
+
+
 - If all is ok, enter this command to download the second installer script:
 
     ```
