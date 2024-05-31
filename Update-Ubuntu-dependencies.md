@@ -1,10 +1,10 @@
 - In the SSH command prompt window, enter the following command to download installer script:
     ```
-    cd && curl https://raw.githubusercontent.com/Guilouz/Klipper-Flsun-Speeder-Pad/main/Downloads/sp_installer1.sh
+    cd && curl -L https://raw.githubusercontent.com/Guilouz/Klipper-Flsun-Speeder-Pad/main/Downloads/sp_installer1.sh -o /home/pi/sp_installer1.sh
     ```
 - Then this command to start the script:
     ```
-    sudo bash sp_installer1.sh
+    sudo bash /home/pi/sp_installer1.sh
     ```
 - You will get asked to enter your current password for verification -> `flsun`.
 
@@ -57,11 +57,11 @@
 - If all is ok, enter this command to download the second installer script:
 
     ```
-    cd && curl https://raw.githubusercontent.com/Guilouz/Klipper-Flsun-Speeder-Pad/main/Downloads/sp_installer2.sh
+    cd && curl -L https://raw.githubusercontent.com/Guilouz/Klipper-Flsun-Speeder-Pad/main/Downloads/sp_installer2.sh -o /home/pi/sp_installer2.sh
     ```
 
 - Then this command to start the script:
     ```
-    sudo bash sp_installer2.sh
+    sudo bash /home/pi/sp_installer2.sh
     ```
 - After completion,  your system is now ready to remove Flsun builds and install official builds.
