@@ -34,7 +34,7 @@
     auth-polkit=false
     ```
 
-    <img width="641" alt="Capture d’écran 2024-05-31 à 12 15 52" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/55d182c7-e498-47e7-9ab6-58a21583c50d">
+    <img width="500" alt="Capture d’écran 2024-05-31 à 12 15 52" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/55d182c7-e498-47e7-9ab6-58a21583c50d">
 
 
 - Then on your keyboard press the `Ctrl + X` keys to exit, `Y` to save and `Enter` to validate and save the file.
