@@ -8,6 +8,11 @@
 > [!NOTE]  
 > **Speeder Pad need to be restored for that. Don't forget to backup your Klipper/Moonraker configuration files first.**
 
+![IMG_0622](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/d276f4c5-1bc7-4802-b04a-a8203960ffce)
+![IMG_0624](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/f620dd50-0ece-45b9-ac64-749164dbf0fc)
+
+
+
 **29/12/2023:**
 - Updated [Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance)) and [Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances)) sections with fix for issue when installing KlipperScreen.
 
