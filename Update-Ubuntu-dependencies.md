@@ -64,4 +64,4 @@
     ```
     sudo bash /home/pi/sp_installer2.sh
     ```
-- After completion,  your system is now ready to remove Flsun builds and install official builds.
+- After completion,  your system is now ready to delete Flsun builds and install official builds.
