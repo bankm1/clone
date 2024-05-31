@@ -50,6 +50,10 @@
     ```
     nmcli device wifi list
     ```
+
+    <img width="821" alt="Capture d’écran 2024-05-31 à 12 18 16" src="https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/c5986141-e2e9-4d79-aee9-80f0e1aff0de">
+
+
 - And connect to your network with this command by replacing `Your_SSID` and `Your_Password`:
     ```
     nmcli device wifi connect "Your_SSID" password "Your_Password"
