@@ -1,6 +1,6 @@
 - In the SSH command prompt window, enter the following command to download installer script:
     ```
-    cd && https://raw.githubusercontent.com/Guilouz/Klipper-Flsun-Speeder-Pad/main/Downloads/sp_installer1.sh
+    cd && curl https://raw.githubusercontent.com/Guilouz/Klipper-Flsun-Speeder-Pad/main/Downloads/sp_installer1.sh
     ```
 - Then this command to start the script:
     ```
