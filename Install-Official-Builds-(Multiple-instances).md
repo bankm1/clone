@@ -1,5 +1,5 @@
 > [!CAUTION]
-> Make sure you have followed this [Update Ubuntu dependencies](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-Ubuntu-dependencies) section before!
+> Make sure you have followed this [Update Dependencies](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-dependencies) section before!
 
 **Note:** Multiple instances corresponds to the use of several printers on the Speeder Pad.
 
