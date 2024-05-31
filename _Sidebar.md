@@ -14,7 +14,7 @@
 > **[• Change Wi-Fi Location](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Change-Wi-Fi-Location)** <br />
 
 ## Klipper Installation
-> **• [Update dependencies](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-dependencies)** <br />
+> **• [Update Dependencies](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Update-dependencies)** <br />
 > **• [Delete Flsun Builds](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Delete-Flsun-Builds)** <br />
 > **• [Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance))** <br />
 > **• [Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances))** <br />
