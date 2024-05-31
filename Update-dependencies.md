@@ -64,6 +64,8 @@
     ```
     sudo bash /home/pi/sp_installer2.sh
     ```
+- You will get asked to enter your current password for verification -> `flsun`.
+
 - After completion, your system is now ready.
 
 - **At this stage, do not restart the Speeder Pad or you will lose SSH access.**
