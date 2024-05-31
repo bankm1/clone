@@ -64,4 +64,8 @@
     ```
     sudo bash /home/pi/sp_installer2.sh
     ```
-- After completion,  your system is now ready to delete Flsun builds and install official builds.
+- After completion, your system is now ready.
+
+- **At this stage, do not restart the Speeder Pad or you will lose SSH access.**
+
+- Follow the [Delete Flsun Builds](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Delete-Flsun-Builds) section to delete Flsun builds and then [Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance)) or [Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances)) section to install official builds.
