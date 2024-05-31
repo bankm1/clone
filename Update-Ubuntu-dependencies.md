@@ -17,7 +17,7 @@
     ```
     sudo apt-get install network-manager -y
     ```
-- The installation will hang on this message "Processing triggers for systemd" and will return an error "Network error: Software caused connection abort", this is normal.
+- The installation will hang on this message **`Processing triggers for systemd`** and will return an error **`Network error: Software caused connection abort`**, this is normal.
 
 - Unplug and plug in the Speeder Pad and wait until KlipperScreen show a connection error message and go to `Menu` --> `Network` and reconnect it to your WiFi network.
 
