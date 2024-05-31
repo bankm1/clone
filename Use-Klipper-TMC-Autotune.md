@@ -6,7 +6,18 @@ This extension calculates good values for most registers of TMC stepper motor dr
 
 ## Installation
 
-- To install this extension, run the installation script using the following command over SSH. This script will download this GitHub repository in home directory, and symlink the files in the Klipper extras folder:
+- In the SSH command prompt window, enter the following commands (one at time) to install needed package:
+  ```
+  source ~/klippy-env/bin/activate
+  ```
+  ```
+  pip install enum
+  ```
+  ```
+  deactivate
+  ```
+
+- Enter this command to install `Klipper TMC Autotune`:
 
   ```
   wget -O - https://raw.githubusercontent.com/andrewmcgr/klipper_tmc_autotune/main/install.sh | bash
