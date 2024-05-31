@@ -5,7 +5,7 @@
     - [Install Official Builds (1 instance)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(1-instance))
     - [Install Official Builds (Multiple instances)](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Install-Official-Builds-(Multiple-instances))
 
-> [!NOTE]  
+> [!CAUTION]  
 > **Speeder Pad need to be restored with this [Restore OS Image File](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/wiki/Restore-OS-Image-File) section for that and the entire process needs to be redone.<br />Don't forget to backup your Klipper/Moonraker configuration files first.**
 
 ![IMG_0622](https://github.com/Guilouz/Klipper-Flsun-Speeder-Pad/assets/12702322/d276f4c5-1bc7-4802-b04a-a8203960ffce)
