@@ -58,6 +58,8 @@ In this section, we will install 3 instances but you can install 2 if you want (
 
 - When installer asks to choose graphical backend, select **Xserver** by typing `X` and confirm with `Enter`.
 
+- When installer asks to install NetworkManager for the network panel, select **No** by typing `N` and confirm with `Enter`.
+
 - When it's done, enter this commands (one at a time):
     ```
     cd ~ && ln -s ~/gcode_files/USB-Disk ~/printer_1_data/gcodes/USB-Disk
