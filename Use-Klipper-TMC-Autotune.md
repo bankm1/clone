@@ -8,7 +8,7 @@ This extension calculates good values for most registers of TMC stepper motor dr
 
 - In the SSH command prompt window, enter the following commands (one at time) to install needed package:
   ```
-  source ~/klippy-env/bin/activate
+  source home/pi/klippy-env/bin/activate
   ```
   ```
   pip install enum
