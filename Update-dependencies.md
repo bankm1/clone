@@ -10,10 +10,7 @@
 
 - After completion, your Speeder Pad will restart.
 
-- Reconnect to the SSH session and enter the following commands (one at time):
-    ```
-    tmux new -s jpd1
-    ```
+- Reconnect to the SSH session and enter the following command:
     ```
     sudo apt-get install network-manager -y
     ```
