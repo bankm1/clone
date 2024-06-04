@@ -43,10 +43,7 @@ In this section, we will install 3 instances but you can install 2 if you want (
 
 - Enter the following commands (one at a time) to install KlipperScreen:
     ```
-    cd ~ && git clone https://github.com/Guilouz/KlipperScreen-Flsun-Speeder-Pad.git
-    ```
-    ```
-    sudo mv ~/KlipperScreen-Flsun-Speeder-Pad ~/KlipperScreen
+    cd ~ && git clone https://github.com/Guilouz/KlipperScreen-Flsun-Speeder-Pad.git /home/pi/KlipperScreen
     ```
     ```
     ./KlipperScreen/scripts/KlipperScreen-install.sh
