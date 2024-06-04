@@ -46,6 +46,20 @@
 
 - Wait until KlipperScreen show a connection error message on the Speeder Pad and go to `Menu` --> `Network` and reconnect it to your WiFi network.
 
+- Enter this commands (one at time):
+    ```
+    sudo systemctl -q disable dhcpcd 2> /dev/null
+    ```
+    ```
+    sudo systemctl -q stop dhcpcd 2> /dev/null
+    ```
+    ```
+    sudo systemctl enable NetworkManager
+    ```
+    ```
+    sudo systemctl -q --no-block start NetworkManager
+    ```
+
 - Enter this command to display the list of available WiFi networks:
     ```
     nmcli device wifi list
