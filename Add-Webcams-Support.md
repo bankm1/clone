@@ -14,7 +14,7 @@ It's possible to improve Webcams support and in particular the framerate by unin
     ```
 - Enter in `1) [Install]` menu by typing `1` then `Enter`:
 
-- Install `13) [Crownest]` by typing `13` then `Enter`.
+- Install `14) [Crownest]` by typing `14` then `Enter`.
 
 - For 1 instance, nothing is asked and installation is automatic.
 
