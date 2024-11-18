@@ -90,8 +90,7 @@ It's possible to improve Webcams support and in particular the framerate by unin
     type: git_repo
     path: ~/crowsnest
     origin: https://github.com/mainsail-crew/crowsnest.git
-    managed_services: crowsnest
-    install_script: tools/install.sh
+    install_script: tools/pkglist.sh
     ```
 - When it's done, restart the Speeder Pad.
 
